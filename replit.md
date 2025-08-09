@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern React-based restaurant website for Georgian Point, an authentic Georgian restaurant located in Baku, Azerbaijan. The application showcases traditional Georgian cuisine with a focus on user experience, featuring a single-page design with smooth scrolling navigation, menu displays, gallery, and contact information. The site is built with React, TypeScript, and modern UI components, using a full-stack architecture with Express.js backend and PostgreSQL database integration.
+This is a modern React-based restaurant website for Georgian Point, an authentic Georgian restaurant located in Baku, Azerbaijan. The application showcases traditional Georgian cuisine with a focus on user experience, featuring a single-page design with smooth scrolling navigation, menu displays, gallery, and contact information. The site is built with React, TypeScript, and modern UI components, fully configured for deployment on Vercel as a static website with complete multilingual support (Russian/English).
 
 ## User Preferences
 
@@ -92,3 +92,21 @@ Preferred communication style: Simple, everyday language.
 - **Date Handling**: date-fns for date manipulation
 - **Carousel**: Embla Carousel for image galleries
 - **Command Interface**: cmdk for search and command functionality
+
+## Deployment Configuration
+
+### Vercel Deployment
+The project is fully configured for seamless deployment on Vercel:
+
+- **vercel.json**: Complete configuration for static site deployment
+- **Build Command**: `vite build` optimized for static generation
+- **Output Directory**: `dist/public` matching Vite build output
+- **SPA Routing**: Configured redirects for single-page application behavior
+- **Documentation**: Complete deployment instructions in README.md and deploy-instructions.md
+
+### Key Features for Production
+- **Multilingual Support**: Complete Russian/English translations throughout the site
+- **Static Optimization**: No server dependencies, fully static website
+- **SEO Ready**: Proper meta tags, semantic HTML structure
+- **Mobile Optimized**: Responsive design with mobile-first approach
+- **Performance**: Optimized bundle size and lazy loading
